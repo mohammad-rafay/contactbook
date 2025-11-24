@@ -63,6 +63,7 @@ const VehicleUserListScreen = () => {
       try {
         await vehicleUserAPI.delete(id);
         setVehicleUsers((prev) => prev.filter((user) => user.id !== id));
+        alert('Vehicle user deleted successfully');
       } catch (error) {
         alert('Failed to delete vehicle user.');
       }

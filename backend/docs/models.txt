@@ -1,0 +1,2 @@
+Phonenumber regex: "https://www.geeksforgeeks.org/python/properly-store-and-validate-phone-numbers-in-django-models/",
+min_length: "https://stackoverflow.com/questions/2470760/charfield-with-fixed-length-how"

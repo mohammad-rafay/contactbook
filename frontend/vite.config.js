@@ -13,8 +13,12 @@ export default defineConfig({
       },
       // Proxy for direct Elasticsearch access
       '/es': {
-        target: 'http://localhost:9200',
+        target: 'https://localhost:9200',
         changeOrigin: true,
+        secure: false,
+        headers:{
+          'Authorization': 'Basic ' + Buffer.from('elastic:_HFAoF0wO6*Wi=mpY1FH').toString('base64')
+        },
         rewrite: (path) => path.replace(/^\/es/, ''),
       },
     },
